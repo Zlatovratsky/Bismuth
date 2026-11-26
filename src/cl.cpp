@@ -10,7 +10,7 @@ static isize gpuCoreCount = -1;
 
 bool fetchGPUCoreCount() {
     GLint maxComputeWorkGroupCountX = 0;
-    glGetIntegeri_v(MAX_COMPUTE_WORK_GROUP_COUNT, 0, &maxComputeWorkGroupCountX);
+    glGetIntegeri_v(GL_MAX_COMPUTE_WORK_GROUP_COUNT, 0, &maxComputeWorkGroupCountX);
     gpuCoreCount = static_cast<isize>(maxComputeWorkGroupCountX);
     return true;
 }
