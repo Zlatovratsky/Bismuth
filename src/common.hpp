@@ -90,10 +90,6 @@ inline bool isNVidiaGPU() {
     return strcmp((const char*)glGetString(GL_VENDOR), "NVIDIA Corporation") == 0;
 }
 
-inline bool isAMDGPU() {
-    return strcmp((const char*)glGetString(GL_VENDOR), "AMD") == 0;
-}
-
 inline bool isIntelGPU() {
     return strcmp((const char*)glGetString(GL_VENDOR), "Intel") == 0;
 }

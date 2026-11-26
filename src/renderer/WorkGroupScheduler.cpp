@@ -47,13 +47,8 @@ void SortedObjectBatch::bindBuffers() {
 }
 
 WorkGroupScheduler::WorkGroupScheduler() {
-    if (maxWorkGroupCount == -1) {
+    if (maxWorkGroupCount == -1)
         maxWorkGroupCount = getGPUCoreCount();
-        if (maxWorkGroupCount == -1)
-            maxWorkGroupCount = 8000; // dummy value
-        else
-            maxWorkGroupCount = (double)maxWorkGroupCount * WORK_GROUPS_PER_GPU_CORES;
-    }
 }
 
 WorkGroupScheduler::~WorkGroupScheduler() {
