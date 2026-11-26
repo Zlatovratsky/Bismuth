@@ -1,5 +1,7 @@
 #include "cl.hpp"
 
+#define GL_MAX_COMPUTE_WORK_GROUP_COUNT 0x91BE
+
 using namespace geode::prelude;
 
 const isize MIN_MAX_COMPUTE_WORK_GROUP_COUNT = 65535;
